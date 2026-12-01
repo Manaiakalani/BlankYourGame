@@ -1,34 +1,34 @@
-# 🎮 Blank Your Game - 2026 Refresh
+# Blank Your Game
 
 A modern, sleek one-page gaming platform website focused on user experience and social media engagement.
 
 ![Blank Your Game home](docs/screenshot.png)
 
-## ✨ What's New in This Refresh
+## What's on the site
 
-### User Experience Improvements
-- **Streamlined One-Page Design** - All content flows naturally in a single scrolling experience
-- **Cleaner Visual Hierarchy** - Removed excessive slang for a more professional, yet fun aesthetic
-- **Improved Navigation** - Sticky navbar with smooth scrolling to sections
-- **Better Mobile Experience** - Fully responsive with animated hamburger menu
-- **Reduced Cognitive Load** - Consolidated sections for easier scanning
+### User experience
+- **Streamlined one-page design:** all content flows naturally in a single scrolling experience
+- **Cleaner visual hierarchy:** removed excessive slang for a more professional, yet fun aesthetic
+- **Improved navigation:** sticky navbar with smooth scrolling to sections
+- **Better mobile experience:** fully responsive with animated hamburger menu
+- **Reduced cognitive load:** consolidated sections for easier scanning
 
-### Social Media Focus
-- **Prominent Social Cards** - Twitter, Facebook, and Email as primary CTAs in the Connect section
-- **Hero Social Links** - Quick access to socials right in the hero section
-- **Footer Social Bar** - All platforms (Twitter, Facebook, Email, Discord, Twitch, YouTube, Instagram)
-- **Click Tracking Ready** - Console logging for social link clicks (easy to integrate with analytics)
+### Social media
+- **Prominent social cards:** Twitter, Facebook, and Email as primary CTAs in the Connect section
+- **Hero social links:** quick access to socials right in the hero section
+- **Footer social bar:** all platforms (Twitter, Facebook, Email, Discord, Twitch, YouTube, Instagram)
+- **Click tracking ready:** console logging for social link clicks (easy to integrate with analytics)
 
-### Easter Eggs Preserved 🥚
-- **Konami Code** - Press `↑↑↓↓←→←→BA` for the legendary surprise!
+### Easter eggs
+- **Konami code:** press `↑↑↓↓←→←→BA` for the legendary surprise!
   - Rainbow animated overlay
   - Floating emojis celebration
   - Achievement badges
   - Sparkle cursor effect
   - Console easter egg message
-- **Hint Card** - Subtle hint in the Connect section for the Konami code
+- **Hint card:** subtle hint in the Connect section for the Konami code
 
-## 🚀 Quick Start
+## Quick start
 
 1. Open `index.html` in your browser
 2. Or serve it locally with any static server:
@@ -36,17 +36,17 @@ A modern, sleek one-page gaming platform website focused on user experience and 
    npx serve .
    ```
 
-## 📁 File Structure
+## File structure
 
 ```
 blank-your-game/
 ├── index.html      # Main HTML file
 ├── styles.css      # All styles (CSS variables, responsive design)
-├── script.js       # Interactivity & Easter eggs
+├── script.js       # Interactivity and Easter eggs
 └── README.md       # This file
 ```
 
-## 🎨 Design System
+## Design system
 
 ### Colors
 - Primary Pink: `#ff6b6b`
@@ -60,7 +60,7 @@ blank-your-game/
 - Headers: Orbitron (Google Fonts)
 - Body: Space Grotesk (Google Fonts)
 
-## 🔗 Social Media Links
+## Social media links
 
 Update these URLs in the HTML to point to your actual profiles:
 - Twitter: `https://twitter.com/blankyourgame`
@@ -71,14 +71,14 @@ Update these URLs in the HTML to point to your actual profiles:
 - YouTube: `https://youtube.com/@blankyourgame`
 - Instagram: `https://instagram.com/blankyourgame`
 
-## 🌐 Browser Support
+## Browser support
 
-- ✅ Chrome/Edge (Chromium)
-- ✅ Firefox
-- ✅ Safari
-- ✅ Mobile browsers
+- Chrome/Edge (Chromium)
+- Firefox
+- Safari
+- Mobile browsers
 
-## 📱 Accessibility
+## Accessibility
 
 - Semantic HTML structure
 - Focus-visible states for keyboard navigation
@@ -86,18 +86,14 @@ Update these URLs in the HTML to point to your actual profiles:
 - Reduced motion support via `prefers-reduced-motion`
 - High contrast text
 
-## ⚡ Performance
+## Performance
 
 - No external JavaScript frameworks
 - Throttled scroll events
 - Intersection Observer for lazy animations
 - CSS-only parallax effects
-- Minimal dependencies (only Font Awesome & Google Fonts)
+- Minimal dependencies (only Font Awesome and Google Fonts)
 
-## 📄 License
+## License
 
-MIT License - Use it, modify it, make it your own!
-
----
-
-Made with 💖 by the Blank Your Game team
+MIT License. Use it, modify it, make it your own!
