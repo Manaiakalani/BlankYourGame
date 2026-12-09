@@ -1,8 +1,8 @@
-# Blank Your Game
-
-A modern, sleek one-page gaming platform website focused on user experience and social media engagement.
-
-![Blank Your Game home](docs/screenshot.png)
+<div align="center">
+  <h1>Blank Your Game</h1>
+  <p><strong>A modern, sleek one-page gaming platform website focused on user experience and social media engagement.</strong></p>
+  <img src="docs/screenshot.png" alt="Blank Your Game home" width="800" />
+</div>
 
 ## What's on the site
 
