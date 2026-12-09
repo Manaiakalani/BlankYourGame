@@ -1,4 +1,5 @@
 <div align="center">
+  <img src="docs/assets/logo.svg" alt="Blank Your Game logo" width="96" />
   <h1>Blank Your Game</h1>
   <p><strong>A modern, sleek one-page gaming platform website focused on user experience and social media engagement.</strong></p>
   <img src="docs/screenshot.png" alt="Blank Your Game home" width="800" />
