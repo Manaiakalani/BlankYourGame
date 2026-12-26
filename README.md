@@ -3,6 +3,7 @@
   <h1>Blank Your Game</h1>
   <p><strong>A modern, sleek one-page gaming platform website focused on user experience and social media engagement.</strong></p>
   <p>
+    <a href="https://www.blankyourgame.com/"><img src="https://img.shields.io/badge/Website-Live-brightgreen" alt="Live website" /></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-ff6b6b" alt="License: MIT" /></a>
     <img src="https://img.shields.io/badge/stack-HTML%20%2B%20CSS%20%2B%20vanilla%20JS-4ecdc4" alt="HTML, CSS, and vanilla JavaScript" />
   </p>
@@ -11,12 +12,13 @@
     <a href="#quick-start">Quick start</a> &middot;
     <a href="#project-structure">Project structure</a> &middot;
     <a href="#testing-and-deployment">Testing and deployment</a> &middot;
+    <a href="#contributing">Contributing</a> &middot;
     <a href="#license">License</a>
   </p>
   <img src="docs/screenshot.png" alt="Blank Your Game home" width="800" />
 </div>
 
-A single-page gaming community landing site with a glitch hero, scroll reveals, animated counters, a light/dark theme toggle, social calls to action, and a Konami-code easter egg. It is plain HTML, CSS, and JavaScript with no build step or framework.
+**Blank Your Game is a responsive one-page gaming community website with a glitch hero, scroll reveals, animated counters, a light/dark theme toggle, social calls to action, and a Konami-code easter egg.** It is plain HTML, CSS, and JavaScript with no build step or framework, live at [www.blankyourgame.com](https://www.blankyourgame.com/).
 
 ## What's on the site
 
@@ -69,8 +71,10 @@ blank-your-game/
 ├── index.html        # Page markup, metadata, analytics snippet
 ├── styles.css        # CSS variables, layout, themes, animations, responsive rules
 ├── script.js         # Theme, navigation, scroll effects, counters, Konami egg
-├── robots.txt        # Crawler directives
-├── docs/             # README logo and screenshot
+├── favicon.svg       # Site icon (same mark as docs/assets/logo.svg)
+├── robots.txt        # Crawler directives and sitemap location
+├── sitemap.xml       # Sitemap for https://www.blankyourgame.com/
+├── docs/             # README logo, screenshot, and social preview image
 ├── LICENSE           # MIT License
 └── .github/workflows/ # Azure Static Web Apps deploy workflow
 ```
@@ -134,6 +138,16 @@ To verify changes locally, open the page and check the theme toggle (including p
 - **Illustrative stats**: the counters use fixed `data-target` values in the markup (1,000,000 gamers, 50,000 games, 24 hours, 99%); they are not fetched from a backend.
 - **Social URLs are placeholders**: update the profile links and email before publishing for a real brand.
 - **Single page**: there is no routing, backend, or account system.
+
+## SEO and sharing
+
+- `index.html` sets a canonical URL, Open Graph, and Twitter Card metadata for `https://www.blankyourgame.com/`, using `docs/screenshot.png` as the 1440×900 share image.
+- `favicon.svg`, `robots.txt`, and `sitemap.xml` are served from the site root; Azure Static Web Apps deploys the repository root, so no extra build step is needed.
+- JSON-LD `WebSite` structured data is embedded in the page head.
+
+## Contributing
+
+Issues and pull requests are welcome in [Manaiakalani/BlankYourGame](https://github.com/Manaiakalani/BlankYourGame/issues). Keep the site framework-free, test the theme toggle, mobile menu, counters, and Konami sequence locally, and update this README when behavior changes.
 
 ## License
 
