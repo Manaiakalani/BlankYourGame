@@ -24,7 +24,7 @@
 
 ### User experience
 
-- **Streamlined one-page design:** Home, What's the Tea? (about), a platform stats band, Slide Into Our DMs (connect), and a footer, all in one scrolling page.
+- **One-page design:** Home, What's the Tea? (about), a platform stats band, Slide Into Our DMs (connect), and a footer, all in one scrolling page.
 - **Light and dark themes:** the navbar moon/sun button switches `data-theme` on `<html>`, updates the browser theme-color meta tag, and saves the choice in `localStorage` (dark is the default).
 - **Navigation:** sticky navbar with a scrolled state, smooth anchor scrolling with an 80px header offset, and an animated hamburger menu on mobile (closes on link click or Escape).
 - **Motion and feedback:** parallax background layers, `IntersectionObserver` reveals for cards and stat items, counters that count up when the stats band enters view, button ripple effects, and a welcome notification after 1.5 seconds.
